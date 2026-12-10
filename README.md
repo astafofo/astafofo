@@ -63,7 +63,7 @@ Reverse engineering, malware analysis, debugging unknown binaries, and legacy so
 <h3 align="center">🎧 Music</h3>
 
 <div align="center">
-  <img src="https://spotify-recently-played-readme.vercel.app/api?user=31pl3m4zhynwzxmxk5j4l3i5k7ae" />
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31pl3m4zhynwzxmxk5j4l3i5k7ae&radius=6&footer=wave" />
 </div>
 
 ---
