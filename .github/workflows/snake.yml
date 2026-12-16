@@ -28,8 +28,8 @@ jobs:
         with:
           github_user_name: astafofo
           outputs: |
-            assets/github-snake.svg
-            assets/github-snake-dark.svg?palette=github-dark
+            assets/github-snake.svg?color_snake=#38BDF8&color_dots=#DBEAFE,#93C5FD,#60A5FA,#2563EB,#1E40AF
+            assets/github-snake-dark.svg?color_snake=#38BDF8&color_dots=#0B1B33,#123D73,#155AB5,#2284E8,#80CFFF
       - name: Save only the two animations
         env:
           GH_TOKEN: ${{ github.token }}
