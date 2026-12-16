@@ -39,7 +39,12 @@ Mostly interested in reverse engineering, Windows internals, binary analysis and
 
 <h3 align="center">📊 Statistics</h3>
 
-[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=astafofo&data=followers,repositories,stars,commits&theme=tokyonight)](https://github.com/astafofo)
+[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=astafofo&data=followers,repositories,stars,commits&theme=darkmode)](https://github.com/astafofo)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
+  <img alt="Snake moving through Astafofo’s GitHub contributions" src="./assets/github-snake.svg" width="100%" />
+</picture>
 
 <div align="center">
   <img src="https://count.getloli.com/@:astafofo?name=%3Aastafofo&theme=booru-lewd&padding=7&offset=0&align=top&scale=1" />
